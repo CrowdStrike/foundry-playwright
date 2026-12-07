@@ -50,5 +50,11 @@
   "engines": {
     "node": ">=24"
   },
+  "pnpm": {
+    "overrides": {
+      "cross-spawn@7": "7.1.2",
+      "minimatch@>=9": "11.0.10"
+    }
+  },
   "packageManager": "pnpm@10.34.5"
 }
